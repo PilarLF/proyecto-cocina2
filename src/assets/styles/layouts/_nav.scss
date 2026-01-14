@@ -2,14 +2,14 @@
 
 
 .c-nav__link{
-  color: $color-dark;        // tu color definido en _variables.scss
-  font-family: $font-secondary;
-  text-decoration: none;     // quita el subrayado
+  color: --color-dark;        
+  font-family: --font-secondary;
+  text-decoration: none;     
   transition: color 0.3s ease;
 
   &:hover {
-    color: $color-primary;   // color al pasar el ratón
-    text-decoration: underline; // opcional
+    color: --color-primary;   
+    text-decoration: underline; 
   }
 }
 

@@ -1,227 +1,245 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jornadas de Cocina Tradicional  |  Génova 2025</title>
-  <!-- Bootstrap CSS -->
+  <title>Jornadas de Cocina Tradicional | Génova 2025</title>
+  <link rel="stylesheet" href="./assets/styles/tailwind.css">
   <link rel="stylesheet" href="./assets/styles/main.scss">
-  <!-- FontAwesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="page page--home">
+<body class="bg-gray-50">
 
   <!-- Header component -->
-  <header class="header">
-    <div class="header__inner">
-      <a href="index.html" class="header__logo">
-        <i class="fas fa-utensils"></i>
-        <span>COCINA</span>
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="logo-link">
+        <i class="fas fa-utensils text-2xl"></i>
+        <span class="ml-2 text-xl font-bold">COCINA</span>
       </a>
-      <nav >
-        <ul class="header__nav">
-          <li class="c-nav__item">
-            <a href="ponentes.html" class="c-nav__link">Ponentes</a>
+      <nav>
+        <ul class="flex gap-6">
+          <li>
+            <a href="ponentes.html" class="nav-link nav-link--active">Ponentes</a>
           </li>
-          <li class="c-nav__item">
-            <a href="article.html" class="c-nav__link">Artículos</a>
+          <li>
+            <a href="article.html" class="nav-link">Artículos</a>
           </li>
-          <li class="c-nav__item">
-        <a href="contacto.html" class="c-nav__link">Contáctanos</a>
+          <li>
+            <a href="contacto.html" class="nav-link">Contáctanos</a>
           </li>
         </ul>
       </nav>
     </div>
   </header>
 
-<section class="page page--participantes">
-  <header class="c-page-header">
-    <h1 class="c-page-header__title">Ponentes y Participantes</h1>
-    <p class="c-page-header__subtitle">
-      Conoce a los expertos que compartirán su conocimiento y pasión por la cocina tradicional durante las jornadas
-    </p>
-  </header>
+  <!-- Main Content -->
+  <section class="py-16 px-4">
+    <!-- Page Header -->
+    <header class="text-center mb-12 max-w-4xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+        Ponentes y Participantes
+      </h1>
+      <p class="text-lg text-gray-600">
+        Conoce a los expertos que compartirán su conocimiento y pasión por la cocina tradicional durante las jornadas
+      </p>
+    </header>
 
-  <div class="c-participants-grid">
-<!--PARTICIPANTES FLEXBOX-->
-    <article class="c-participant-card">
-      <div class="c-participant-card__image-wrapper">
-        <div class="c-participant-card__avatar">
-          <!-- <i class="fas fa-user-circle c-participant-card__avatar-icon"></i> -->
-           <img src="assets/images/chef1.jpg" alt="ponente" class="c-participant-card__avatar-img">
+    <!-- Participants Grid -->
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl">
+      
+      <!-- Participant Card 1 -->
+      <!-- <article class="participant-card">
+        <div class="relative mb-6">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-orange-500 shadow-lg">
+            <img src="assets/images/chef1.jpg" alt="Chef María González" class="w-full h-full object-cover">
+          </div>
         </div>
-      </div>
-      <div class="c-participant-card__content">
-        <h2 class="c-participant-card__name">Chef María González</h2>
-        <p class="c-participant-card__title">Especialista en Cocina Mediterránea</p>
-        <div class="c-participant-card__location">
-          <i class="fas fa-map-marker-alt"></i>
-          <span>Elche, Alicante</span>
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-gray-800 mb-2">Chef María González</h2>
+          <p class="text-orange-600 font-semibold mb-3">Especialista en Cocina Mediterránea</p>
+          <div class="flex items-center justify-center gap-2 text-gray-600 mb-4">
+            <i class="fas fa-map-marker-alt text-orange-500"></i>
+            <span>Elche, Alicante</span>
+          </div>
+          <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+            Con más de 5 años de experiencia, María ha dedicado su vida a preservar las recetas tradicionales de la huerta alicantina.
+          </p>
+          <span class="specialty-badge">
+            <i class="fas fa-award"></i>
+            Arroces tradicionales
+          </span>
         </div>
-        <p class="c-participant-card__description">
-          Con más de 5 años de experiencia, María ha dedicado su vida a preservar las recetas tradicionales de la huerta alicantina.
-        </p>
-        <span class="c-participant-card__specialty">
-          <i class="fas fa-award"></i>
-          Arroces tradicionales
-        </span>
-      </div>
-    </article>
+      </article> -->
 
-    <article class="c-participant-card">
-      <div class="c-participant-card__image-wrapper">
-        <div class="c-participant-card__avatar">
-            <img src="assets/images/chef6.jpg" alt="ponente" class="c-participant-card__avatar-img">
+      <!-- Participant Card 2 -->
+      <!-- <article class="participant-card">
+        <div class="relative mb-6">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-orange-500 shadow-lg">
+            <img src="assets/images/chef6.jpg" alt="Fernando González" class="w-full h-full object-cover">
+          </div>
         </div>
-      </div>
-      <div class="c-participant-card__content">
-        <h2 class="c-participant-card__name">Fernando González</h2>
-        <p class="c-participant-card__title">Maestro artesano</p>
-        <div class="c-participant-card__location">
-          <i class="fas fa-map-marker-alt"></i>
-          <span>Génova, Italia</span>
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-gray-800 mb-2">Fernando González</h2>
+          <p class="text-orange-600 font-semibold mb-3">Maestro artesano</p>
+          <div class="flex items-center justify-center gap-2 text-gray-600 mb-4">
+            <i class="fas fa-map-marker-alt text-orange-500"></i>
+            <span>Génova, Italia</span>
+          </div>
+          <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+            Experto en la elaboración de postres artesanos genoveses y en la tradición de la cocina italiana.
+          </p>
+          <span class="specialty-badge">
+            <i class="fas fa-award"></i>
+            Panadería tradicional genovesa
+          </span>
         </div>
-        <p class="c-participant-card__description">
-          Experto en la elaboración de postres artesanos genoveses y en la tradición de la cocina italiana.
-        </p>
-        <span class="c-participant-card__specialty">
-          <i class="fas fa-award"></i>
-          Panadería tradicional genovesa
-        </span>
-      </div>
-    </article>
+      </article> -->
 
-    <article class="c-participant-card">
-      <div class="c-participant-card__image-wrapper">
-        <div class="c-participant-card__avatar">
-            <img src="assets/images/chef5.jpg" alt="ponente" class="c-participant-card__avatar-img">
-        </div>
-      </div>
-      <div class="c-participant-card__content">
-        <h2 class="c-participant-card__name">Patricia Martínez</h2>
-        <p class="c-participant-card__title">Podcaster en "Cocina tradicional"</p>
-        <div class="c-participant-card__location">
-          <i class="fas fa-map-marker-alt"></i>
-          <span>Bolonia, Italia</span>
-        </div>
-        <p class="c-participant-card__description">
-          Desde hace 4 años tiene un podcast de éxito donde, además de entretener, informa sobre diferentes platos tradicionales italianos y comunica sobre su impacto actual. Nos dará una visión moderna sobre lo "tradicional"
-        </p>
-        <span class="c-participant-card__specialty">
-          <i class="fas fa-award"></i>
-         Aperol
-        </span>
-      </div>
-    </article>
+      <!-- participant-card.html -->
+      <include src="./components/_participant-card.html"
+       locals= ' {"name": "Chef María González", "image": "assets/images/chef1.jpg", "title": "Especialista en Cocina Mediterránea", "location": "Elche, Alicante", "description": "Con más de 5 años de experiencia, María ha dedicado su vida a preservar las recetas tradicionales de la huerta alicantina.", "specialty": "Arroces tradicionales"} '>
+      </include>
 
-    <article class="c-participant-card">
-      <div class="c-participant-card__image-wrapper">
-        <div class="c-participant-card__avatar">
-            <img src="assets/images/chef2.jpg" alt="ponente" class="c-participant-card__avatar-img">
-        </div>
-      </div>
-      <div class="c-participant-card__content">
-        <h2 class="c-participant-card__name">Isabel Fernández</h2>
-        <p class="c-participant-card__title">Guisos tradicionales</p>
-        <div class="c-participant-card__location">
-          <i class="fas fa-map-marker-alt"></i>
-          <span>Génova, Italia</span>
-        </div>
-        <p class="c-participant-card__description">
-          Maestra en la elaboración de guisos de cuchara. Sus recetas se han transmitido de generación en generación.
-        </p>
-        <span class="c-participant-card__specialty">
-          <i class="fas fa-award"></i>
-          Guisos italianos
-        </span>
-      </div>
-    </article>
+      <include src="./components/_participant-card.html"
+       locals=' {"name": "Chef Fernando González", "image": "assets/images/chef6.jpg", "title": "Maestro artesano", "location": "Génova, Italia", "description": "Experto en la elaboración de postres artesanos genoveses y en la tradición de la cocina italiana.", "specialty": "Panadería tradicional genovesa"}'>
+      </include>
 
-    <article class="c-participant-card">
-      <div class="c-participant-card__image-wrapper">
-        <div class="c-participant-card__avatar">
-            <img src="assets/images/chef3.jpg" alt="ponente" class="c-participant-card__avatar-img">
+      <!-- Participant Card 3 -->
+      <article class="participant-card">
+        <div class="relative mb-6">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-orange-500 shadow-lg">
+            <img src="assets/images/chef5.jpg" alt="Patricia Martínez" class="w-full h-full object-cover">
+          </div>
         </div>
-      </div>
-      <div class="c-participant-card__content">
-        <h2 class="c-participant-card__name">Oriol Fatra</h2>
-        <p class="c-participant-card__title">Maestro panadero</p>
-        <div class="c-participant-card__location">
-          <i class="fas fa-map-marker-alt"></i>
-          <span>Barcelona, España</span>
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-gray-800 mb-2">Patricia Martínez</h2>
+          <p class="text-orange-600 font-semibold mb-3">Podcaster en "Cocina tradicional"</p>
+          <div class="flex items-center justify-center gap-2 text-gray-600 mb-4">
+            <i class="fas fa-map-marker-alt text-orange-500"></i>
+            <span>Bolonia, Italia</span>
+          </div>
+          <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+            Desde hace 4 años tiene un podcast de éxito donde, además de entretener, informa sobre diferentes platos tradicionales italianos y comunica sobre su impacto actual. Nos dará una visión moderna sobre lo "tradicional"
+          </p>
+          <span class="specialty-badge">
+            <i class="fas fa-award"></i>
+            Aperol
+          </span>
         </div>
-        <p class="c-participant-card__description">
-          Su panadería tradicional se ubica en Barcelona pero es mundialmente reconocida. Años de experiencia le han permitido conocer todo sobre este mundo al que nos abrirá las puertas. 
-        </p>
-        <span class="c-participant-card__specialty">
-          <i class="fas fa-award"></i>
-          Arroces tradicionales
-        </span>
-      </div>
-    </article>
+      </article>
 
-    <article class="c-participant-card">
-      <div class="c-participant-card__image-wrapper">
-        <div class="c-participant-card__avatar">
-           <img src="assets/images/chef4.jpg" alt="ponente" class="c-participant-card__avatar-img">
+      <!-- Participant Card 4 -->
+      <article class="participant-card">
+        <div class="relative mb-6">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-orange-500 shadow-lg">
+            <img src="assets/images/chef2.jpg" alt="Isabel Fernández" class="w-full h-full object-cover">
+          </div>
         </div>
-      </div>
-      <div class="c-participant-card__content">
-        <h2 class="c-participant-card__name">Daniel Pérez</h2>
-        <p class="c-participant-card__title">Especialista en pastas</p>
-        <div class="c-participant-card__location">
-          <i class="fas fa-map-marker-alt"></i>
-          <span>Nápoles, Italia</span>
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-gray-800 mb-2">Isabel Fernández</h2>
+          <p class="text-orange-600 font-semibold mb-3">Guisos tradicionales</p>
+          <div class="flex items-center justify-center gap-2 text-gray-600 mb-4">
+            <i class="fas fa-map-marker-alt text-orange-500"></i>
+            <span>Génova, Italia</span>
+          </div>
+          <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+            Maestra en la elaboración de guisos de cuchara. Sus recetas se han transmitido de generación en generación.
+          </p>
+          <span class="specialty-badge">
+            <i class="fas fa-award"></i>
+            Guisos italianos
+          </span>
         </div>
-        <p class="c-participant-card__description">
-          Si un plato caracteriza la gastronomía italiana es la pizza. Aunque parezca sencillo, solo algunos conocen los entramados de este plato, y Dani es uno de ellos. Nos contará los secretos para hacer la mejor pizza italiana.
-        </p>
-        <span class="c-participant-card__specialty">
-          <i class="fas fa-award"></i>
-          Pizzas tradicionales
-        </span>
-      </div>
-    </article>
+      </article>
 
-    
-    <!-- Repetir para cada participante -->
-  </div>
-</section>
+      <!-- Participant Card 5 -->
+      <article class="participant-card">
+        <div class="relative mb-6">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-orange-500 shadow-lg">
+            <img src="assets/images/chef3.jpg" alt="Oriol Fatra" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-gray-800 mb-2">Oriol Fatra</h2>
+          <p class="text-orange-600 font-semibold mb-3">Maestro panadero</p>
+          <div class="flex items-center justify-center gap-2 text-gray-600 mb-4">
+            <i class="fas fa-map-marker-alt text-orange-500"></i>
+            <span>Barcelona, España</span>
+          </div>
+          <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+            Su panadería tradicional se ubica en Barcelona pero es mundialmente reconocida. Años de experiencia le han permitido conocer todo sobre este mundo al que nos abrirá las puertas.
+          </p>
+          <span class="specialty-badge">
+            <i class="fas fa-award"></i>
+            Arroces tradicionales
+          </span>
+        </div>
+      </article>
 
+      <!-- Participant Card 6 -->
+      <article class="participant-card">
+        <div class="relative mb-6">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-orange-500 shadow-lg">
+            <img src="assets/images/chef4.jpg" alt="Daniel Pérez" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-gray-800 mb-2">Daniel Pérez</h2>
+          <p class="text-orange-600 font-semibold mb-3">Especialista en pastas</p>
+          <div class="flex items-center justify-center gap-2 text-gray-600 mb-4">
+            <i class="fas fa-map-marker-alt text-orange-500"></i>
+            <span>Nápoles, Italia</span>
+          </div>
+          <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+            Si un plato caracteriza la gastronomía italiana es la pizza. Aunque parezca sencillo, solo algunos conocen los entramados de este plato, y Dani es uno de ellos. Nos contará los secretos para hacer la mejor pizza italiana.
+          </p>
+          <span class="specialty-badge">
+            <i class="fas fa-award"></i>
+            Pizzas tradicionales
+          </span>
+        </div>
+      </article>
+
+    </div>
+  </section>
 
   <!-- Footer Component -->
-  <footer class="c-footer">
-    <div class="c-footer__uppertext">
-      <span> Descubre los verdaderos secretos de la cocina tradicional genovesa de la mano de nuestros ponentes, amplía tus conocimientos y ponlos en práctica en nuestros talleres</span>
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="bg-orange-600 text-white py-6 text-center mb-8">
+      <span class="text-lg px-4 block">
+        Descubre los verdaderos secretos de la cocina tradicional genovesa de la mano de nuestros ponentes, amplía tus conocimientos y ponlos en práctica en nuestros talleres
+      </span>
     </div>
-    <div class="c-footer__inner">
-      <div class="c-footer__logo">
-        <i class="fas fa-utensils"></i>
-        <span>COCINA</span>
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col items-center gap-6">
+        <div class="logo-link text-white">
+          <i class="fas fa-utensils text-3xl"></i>
+          <span class="ml-2 text-2xl font-bold">COCINA</span>
+        </div>
+        <nav>
+          <ul class="flex flex-wrap justify-center gap-6">
+            <li><a href="index.html" class="hover:text-orange-400 transition-colors">Portada</a></li>
+            <li><a href="ponentes.html" class="hover:text-orange-400 transition-colors">Ponentes</a></li>
+            <li><a href="article.html" class="hover:text-orange-400 transition-colors">Artículos</a></li>
+            <li><a href="contacto.html" class="hover:text-orange-400 transition-colors">Contáctanos</a></li>
+          </ul>
+        </nav>
+        <div class="flex gap-4">
+          <a href="#" class="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors" aria-label="Google Plus">
+            <i class="fab fa-google-plus-g"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+        <p class="text-gray-400 text-sm text-center">
+          Ayuntamiento de Elche - Concejalía de Cultura · © 2025 Jornadas de Cocina Tradicional
+        </p>
       </div>
-      <nav class="c-footer__nav">
-        <ul class="c-footer__nav-list">
-          <li><a href="index.html" class="c-footer__link">Portada</a></li>
-          <li><a href="ponentes.html" class="c-footer__link">Ponentes</a></li>
-          <li><a href="article.html" class="c-footer__link">Artículos</a></li>
-          <li><a href="Contáctanos" class="c-footer__link">Contáctanos</a></li>
-        </ul>
-      </nav>
-      <div class="c-footer__social">
-        <a href="#" class="c-footer__social-link" aria-label="Google Plus">
-          <i class="fab fa-google-plus-g"></i>
-        </a>
-        <a href="#" class="c-footer__social-link" aria-label="Facebook">
-          <i class="fab fa-facebook-f"></i>
-        </a>
-        <a href="#" class="c-footer__social-link" aria-label="Twitter">
-          <i class="fab fa-twitter"></i>
-        </a>
-      </div>
-      <p class="c-footer__text">
-        Ayuntamiento de Elche - Concejalía de Cultura · © 2025 Jornadas de Cocina Tradicional
-      </p>
     </div>
   </footer>
 

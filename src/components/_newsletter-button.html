@@ -1,0 +1,8 @@
+<!-- src/components/newsletter-button.html -->
+<!-- locals: { text, ariaLabel } -->
+<button type="button" class="btn-subscribe" aria-label="{{ ariaLabel || text }}">
+    <div class="text-center p-6 bg-white rounded-lg shadow-md">
+        <i class="fas fa-envelope mr-2"></i>
+        {{ text || "Suscribirse" }}
+    </div>
+</button>

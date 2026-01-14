@@ -28,13 +28,19 @@
 @use 'layouts/header';
 @use 'layouts/footer';
 
+
 // 3. Components
+
 @use 'components/button';
 @use 'components/poster';
 @use 'components/info-card';
 @use 'components/article';
 @use 'components/ponentes-card';
 @use 'components/contact-form';
-@use '../../../node_modules/bootstrap/scss/bootstrap';
-
-@layer reset, base, typography, components, overrides;
+// @use '../../../node_modules/bootstrap/scss/bootstrap';
+@use 'components';
+// @import 'tailwind.css';
+// @layer reset, base, typography, components, overrides;
+// @tailwind base;
+// @tailwind components;
+// @tailwind utilities;

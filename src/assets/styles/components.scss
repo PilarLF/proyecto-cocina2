@@ -1,0 +1,72 @@
+/* components.scss */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components {
+  /* Botones */
+.btn-primary {
+  @apply bg-primary text-white font-medium rounded-md px-md py-sm shadow-md;
+}
+//ponentes
+// Componentes extraídos con @apply para la página de ponentes
+
+// 1. Clase para las tarjetas de participantes
+// .participant-card {
+//   @apply bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-1;
+// }
+
+// 2. Clase para los enlaces de navegación
+.nav-link {
+  @apply text-gray-700 font-medium hover:text-orange-600 transition-colors duration-200 relative;
+  
+  &--active {
+    @apply text-orange-600;
+    
+    &::after {
+      content: '';
+      @apply absolute bottom-0 left-0 w-full h-0.5 bg-orange-600;
+    }
+  }
+}
+
+// 3. Clase para el logo con icono
+.logo-link {
+  @apply flex items-center text-orange-600 hover:text-orange-700 transition-colors duration-200 no-underline;
+}
+
+}
+
+// Componentes extraídos con @apply para la página de contacto
+
+// 1. Grupo de campo del formulario
+// .form-group {
+//   @apply mb-6;
+// }
+
+// // 2. Etiquetas del formulario
+// .form-label {
+//   @apply block text-sm font-semibold text-gray-700 mb-2;
+// }
+
+// // 3. Inputs de texto y email
+// .form-input {
+//   @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent transition-all duration-200;
+  
+//   &::placeholder {
+//     @apply text-gray-400;
+//   }
+// }
+
+// // 4. Textarea del formulario
+// .form-textarea {
+//   @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent transition-all duration-200;
+  
+//   &::placeholder {
+//     @apply text-gray-400;
+//   }
+// }
+
+// 5. Botón de envío 
+.btn-submit {
+  @apply bg-orange-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 transition-all duration-200 shadow-md hover:shadow-lg;
+}

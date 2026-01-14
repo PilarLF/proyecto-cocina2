@@ -1,0 +1,11 @@
+<!-- src/components/form-field.html -->
+<!-- locals: { id, name, type, label, placeholder, required, rows } -->
+<div class="form-group">
+  <label for="{{ id }}" class="form-label">{{ label }}{{ required ? ' *' : '' }}</label>
+  <input id="{{ id }}" name="{{ name }}" type="{{ type }}" placeholder="{{ placeholder }}" class="form-input" {{ required ? 'required' : '' }}>
+</div>
+<div class="form-group">
+  <label for="{{ id }}" class="form-label">{{ label }}{{ required ? ' *' : '' }}</label>
+  <textarea id="{{ id }}" name="{{ name }}" rows="{{ rows }}" placeholder="{{ placeholder }}" class="form-textarea" {{ required ? 'required' : '' }}></textarea>
+</div>
+

@@ -1,3 +1,4 @@
+@use "sass:math";
 @function column-width($columns, $gap) {
- @return calc(#{100% / $columns} - #{$gap});
+@return calc(#{math.div(100%, $columns)} - #{$gap});
 }

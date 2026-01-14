@@ -1,0 +1,37 @@
+<!-- src/components/participant-card.html -->
+<!-- 
+  COMPONENTE: Tarjeta de Participante
+  ==================================
+  Componente reutilizable para mostrar información de ponentes.
+  
+  PARÁMETROS:
+  - name: Nombre del ponente
+  - title: Título/especialidad
+  - location: Ciudad, país
+  - description: Descripción/biografía
+  - specialty: Especialidad destacada
+  - image: Ruta de la imagen (assets/images/...)
+-->
+
+<article class="participant-card">
+  <div class="relative mb-6">
+    <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-orange-500 shadow-lg">
+      <img src="{{ image }}" alt="{{ name }}" class="w-full h-full object-cover">
+    </div>
+  </div>
+  <div class="text-center">
+    <h2 class="text-2xl font-bold text-gray-800 mb-2">{{ name }}</h2>
+    <p class="text-orange-600 font-semibold mb-3">{{ title }}</p>
+    <div class="flex items-center justify-center gap-2 text-gray-600 mb-4">
+      <i class="fas fa-map-marker-alt text-orange-500"></i>
+      <span>{{ location }}</span>
+    </div>
+    <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+      {{ description }}
+    </p>
+    <span class="specialty-badge">
+      <i class="fas fa-award"></i>
+      {{ specialty }}
+    </span>
+  </div>
+</article>

@@ -3,125 +3,203 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jornadas de Cocina Tradicional  |  Génova 2025</title>
-  <!-- Bootstrap CSS -->
+  <title>Jornadas de Cocina Tradicional | Génova 2025</title>
+  <link rel="stylesheet" href="./assets/styles/tailwind.css">
   <link rel="stylesheet" href="./assets/styles/main.scss">
-  <!-- FontAwesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="page page--home">
+<body class="bg-gray-50">
 
   <!-- Header component -->
-  <header class="header">
-    <div class="header__inner">
-      <a href="index.html" class="header__logo">
-        <i class="fas fa-utensils"></i>
-        <span>COCINA</span>
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="logo-link">
+        <i class="fas fa-utensils text-2xl"></i>
+        <span class="ml-2 text-xl font-bold">COCINA</span>
       </a>
-      <nav >
-        <ul class="header__nav">
-          <li class="c-nav__item">
-            <a href="ponentes.html" class="c-nav__link">Ponentes</a>
+      <nav>
+        <ul class="flex gap-6">
+          <li>
+            <a href="ponentes.html" class="nav-link">Ponentes</a>
           </li>
-          <li class="c-nav__item">
-            <a href="article.html" class="c-nav__link">Artículos</a>
+          <li>
+            <a href="article.html" class="nav-link">Artículos</a>
           </li>
-          <li class="c-nav__item">
-            <a href="contacto.html" class="c-nav__link">Contáctanos</a>
+          <li>
+            <a href="contacto.html" class="nav-link nav-link--active">Contáctanos</a>
           </li>
         </ul>
       </nav>
     </div>
   </header>
 
-<section class="page page--contact">
-  <header class="c-page-header">
-    <h1 class="c-page-header__title">Contacto</h1>
-    <p class="c-page-header__subtitle">
-      ¿Quieres participar en próximas jornadas o colaborar con nosotros? Escríbenos.
-    </p>
-  </header>
-
-  <form class="c-contact-form" name="contact" method="POST" data-netlify="true">
-    <div class="mb-3">
-      <label for="name" class="form-label">Nombre</label>
-      <input type="text" id="name" name="name" class="form-control" required>
-    </div>
-
-    <div class="mb-3">
-      <label for="email" class="form-label">Correo electrónico</label>
-      <input type="email" id="email" name="email" class="form-control" required>
-    </div>
-
-    <div class="mb-3">
-      <label for="message" class="form-label">Mensaje</label>
-      <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
-    </div>
-
-    <button type="submit" class="btn btn-success">Enviar</button>
-  </form>
-</section>
-<!-- 
-<section class="page page--contact">
-  <header class="c-page-header">
-    <h1 class="c-page-header__title">Contacto</h1>
-    <p class="c-page-header__subtitle">
-      ¿Quieres participar en próximas jornadas o colaborar con nosotros? Escríbenos.
-    </p>
-  </header>
-
-  <form class="c-contact-form" name="contact" method="POST" data-netlify="true">
-    <div class="c-contact-form__group">
-      <label for="name" class="c-contact-form__label">Nombre</label>
-      <input type="text" id="name" name="name" class="c-contact-form__input" required>
-    </div>
-
-    <div class="c-contact-form__group">
-      <label for="email" class="c-contact-form__label">Correo electrónico</label>
-      <input type="email" id="email" name="email" class="c-contact-form__input" required>
-    </div>
-
-    <div class="c-contact-form__group">
-      <label for="message" class="c-contact-form__label">Mensaje</label>
-      <textarea id="message" name="message" class="c-contact-form__textarea" rows="5" required></textarea>
-    </div>
-
-    <button type="submit" class="btn btn-success">Enviar</button>
-  </form>
-</section> -->
-
-
-  <!-- Footer Component -->
-  <footer class="c-footer">
-    <div class="c-footer__uppertext">
-      <span> Descubre los verdaderos secretos de la cocina tradicional genovesa de la mano de nuestros ponentes, amplía tus conocimientos y ponlos en práctica en nuestros talleres</span>
-    </div>
-    <div class="c-footer__inner">
-      <div class="c-footer__logo">
-        <i class="fas fa-utensils"></i>
-        <span>COCINA</span>
-      </div>
-      <nav class="c-footer__nav">
-        <ul class="c-footer__nav-list">
-          <li><a href="index.html" class="c-footer__link">Portada</a></li>
-          <li><a href="ponentes.html" class="c-footer__link">Ponentes</a></li>
-          <li><a href="article.html" class="c-footer__link">Artículos</a></li>
-          <li><a href="contacto.html" class="c-footer__link">Contáctanos</a></li>
-        </ul>
-      </nav>
-      <div class="c-footer__social">
-        <a href="#" class="c-footer__social-link" aria-label="Google Plus">
-          <i class="fab fa-google-plus-g"></i>
-        </a>
-        <a href="#" class="c-footer__social-link" aria-label="Facebook">
-          <i class="fab fa-facebook-f"></i>
-        </a>
-        <a href="#" class="c-footer__social-link" aria-label="Twitter">
-          <i class="fab fa-twitter"></i>
-        </a>
-      </div>
-      <p class="c-footer__text">
-        Ayuntamiento de Elche - Concejalía de Cultura · © 2025 Jornadas de Cocina Tradicional
+  <!-- Main Content -->
+  <section class="py-16 px-4 min-h-screen">
+    <!-- Page Header -->
+    <header class="text-center mb-12 max-w-4xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+        Contacto
+      </h1>
+      <p class="text-lg text-gray-600">
+        ¿Quieres participar en próximas jornadas o colaborar con nosotros? Escríbenos.
       </p>
+    </header>
+
+    <!-- Contact Form -->
+    <div class="max-w-2xl mx-auto bg-white rounded-lg shadow-lg p-8 md:p-12">
+      <form class="space-y-6" name="contact" method="POST" data-netlify="true">
+        
+        <!-- Campo Nombre -->
+        <!-- <div class="form-group">
+          <label for="name" class="form-label">
+            Nombre <span class="text-red-500">*</span>
+          </label>
+          <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            class="form-input" 
+            placeholder="Tu nombre completo"
+            required
+          >
+        </div> -->
+
+        <!-- include nombre --> 
+        <include src="./components/_form-input.html"
+          locals='{"id":"name","name":"name","label":"Nombre", "type":"text","placeholder":"Tu nombre completo","required":true}'>
+        </include>
+
+        <!-- Campo Email -->
+        <!-- <div class="form-group">
+          <label for="email" class="form-label">
+            Correo electrónico <span class="text-red-500">*</span>
+          </label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            class="form-input" 
+            placeholder="tu@email.com"
+            required
+          >
+        </div> -->
+        <!-- include email --> 
+        <include src="./components/_form-input.html" 
+        locals='{"id":"email","name":"email","label":"Correo electrónico","placeholder":"tu@email.com","type":"email","required":true}'></include>
+        <!-- Campo Asunto (opcional) -->
+        <!-- <div class="form-group">
+          <label for="subject" class="form-label">
+            Asunto
+          </label>
+          <input 
+            type="text" 
+            id="subject" 
+            name="subject" 
+            class="form-input" 
+            placeholder="Asunto del mensaje"
+          >
+        </div> -->
+        <!-- include asunto --> 
+        <include src="./components/_form-input.html" 
+       locals='{"id":"subject","name":"subject","label":"Asunto","type":"text","placeholder":"Asunto del mensaje", "required":false}'></include>
+        
+        <!-- Campo Mensaje -->
+        <!-- <div class="form-group">
+          <label for="message" class="form-label">
+            Mensaje <span class="text-red-500">*</span>
+          </label>
+          <textarea 
+            id="message" 
+            name="message" 
+            class="form-textarea" 
+            rows="6" 
+            placeholder="Escribe tu mensaje aquí..."
+            required
+          ></textarea>
+        </div> -->
+        <!-- include mensaje (textarea) --> 
+        <include src="./components/_form-textarea.html" 
+        locals='{"id":"message","name":"message","label":"Mensaje","rows":6,"placeholder":"Escribe tu mensaje","required":true}'></include>  
+        
+        <!-- Botón de envío -->
+        <div class="flex justify-center md:justify-start">
+          <button type="submit" class="btn-submit">
+            <i class="fas fa-paper-plane mr-2"></i>
+            Enviar mensaje
+          </button>
+        </div>
+
+        <!-- Mensaje de información -->
+        <p class="text-sm text-gray-500 text-center md:text-left mt-4">
+          <i class="fas fa-info-circle mr-1"></i>
+          Nos pondremos en contacto contigo lo antes posible.
+        </p>
+      </form>
+    </div>
+
+    <!-- Información de contacto adicional -->
+    <div class="max-w-2xl mx-auto mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="text-center p-6 bg-white rounded-lg shadow-md">
+        <i class="fas fa-envelope text-orange-600 text-3xl mb-3"></i>
+        <h3 class="font-semibold text-gray-800 mb-2">Email</h3>
+        <p class="text-gray-600 text-sm">info@jornadascocinagenova.es</p>
+      </div>
+      <div class="text-center p-6 bg-white rounded-lg shadow-md">
+        <i class="fas fa-phone text-orange-600 text-3xl mb-3"></i>
+        <h3 class="font-semibold text-gray-800 mb-2">Teléfono</h3>
+        <p class="text-gray-600 text-sm">+34 965 123 456</p>
+      </div>
+      <div class="text-center p-6 bg-white rounded-lg shadow-md">
+        <i class="fas fa-map-marker-alt text-orange-600 text-3xl mb-3"></i>
+        <h3 class="font-semibold text-gray-800 mb-2">Ubicación</h3>
+        <p class="text-gray-600 text-sm">Elche, Alicante</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Button Component -->
+  <include src="./components/_newsletter-button.html" 
+    locals='{"text":"Suscríbete a nuestro boletín","ariaLabel":"Suscribirse al boletín de noticias"}'>
+  </include>
+  
+  <!-- Footer Component -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="bg-orange-600 text-white py-6 text-center mb-8">
+      <span class="text-lg px-4 block">
+        Descubre los verdaderos secretos de la cocina tradicional genovesa de la mano de nuestros ponentes, amplía tus conocimientos y ponlos en práctica en nuestros talleres
+      </span>
+    </div>
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col items-center gap-6">
+        <div class="logo-link text-white">
+          <i class="fas fa-utensils text-3xl"></i>
+          <span class="ml-2 text-2xl font-bold">COCINA</span>
+        </div>
+        <nav>
+          <ul class="flex flex-wrap justify-center gap-6">
+            <li><a href="index.html" class="hover:text-orange-400 transition-colors">Portada</a></li>
+            <li><a href="ponentes.html" class="hover:text-orange-400 transition-colors">Ponentes</a></li>
+            <li><a href="article.html" class="hover:text-orange-400 transition-colors">Artículos</a></li>
+            <li><a href="contacto.html" class="hover:text-orange-400 transition-colors">Contáctanos</a></li>
+          </ul>
+        </nav>
+        <div class="flex gap-4">
+          <a href="#" class="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors" aria-label="Google Plus">
+            <i class="fab fa-google-plus-g"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+        <p class="text-gray-400 text-sm text-center">
+          Ayuntamiento de Elche - Concejalía de Cultura · © 2025 Jornadas de Cocina Tradicional
+        </p>
+      </div>
     </div>
   </footer>
+
+</body>
+</html>
